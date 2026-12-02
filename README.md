@@ -2,7 +2,7 @@
 
 A trading comps model for **Corning Inc. (NYSE: GLW)** against six US-listed connectivity and optical-components peers. A Python script pulls the market data and builds an Excel workbook that uses formulas throughout, going from inputs to multiples to peer statistics to an implied share price.
 
-![Implied value football field](output/football_field.png)
+![Implied value football field](football_field.png)
 
 ## Key takeaways (closing prices, 1 Dec 2026)
 
